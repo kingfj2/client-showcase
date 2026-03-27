@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <div class="login-layout">
+      <section class="brand-panel">
+        <span class="eyebrow">New client onboarding</span>
+        <h1>Create your account and start collaborating instantly.</h1>
+        <p>
+          Register your client account to access deliverables, view project timelines, approve work,
+          and communicate with your team in one secure workspace.
+        </p>
+
+        <div class="brand-stats">
+          <div class="stat-card">
+            <strong>Fast</strong>
+            <span>Simple onboarding in minutes</span>
+          </div>
+          <div class="stat-card">
+            <strong>Secure</strong>
+            <span>Protected client dashboard access</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="login-container">
+        <div class="login-card-glow"></div>
+        <form id="register-form" class="login-card">
+          <div class="brand-lockup">
+            <div class="brand-icon">+</div>
+            <div>
+              <h2>Create account</h2>
+              <p>Register with your details or continue with your preferred social platform.</p>
+            </div>
+          </div>
+
+          <div class="social-signin">
+            <button type="button" class="social-btn facebook" data-provider="Facebook">
+              <span class="social-icon">f</span>
+              <span>Sign up with Facebook</span>
+            </button>
+            <button type="button" class="social-btn twitter" data-provider="Twitter">
+              <span class="social-icon">𝕏</span>
+              <span>Sign up with Twitter</span>
+            </button>
+            <button type="button" class="social-btn linkedin" data-provider="LinkedIn">
+              <span class="social-icon">in</span>
+              <span>Sign up with LinkedIn</span>
+            </button>
+          </div>
+
+          <div class="divider">
+            <span>or register with email</span>
+          </div>
+
+          <div class="form-group">
+            <label for="full-name">Full Name</label>
+            <input type="text" id="full-name" name="full-name" placeholder="Enter your full name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="company-name">Company</label>
+            <input type="text" id="company-name" name="company-name" placeholder="Your company name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="register-email">Business Email</label>
+            <input type="email" id="register-email" name="register-email" placeholder="name@company.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="register-password">Password</label>
+            <input type="password" id="register-password" name="register-password" placeholder="Create a password" required>
+          </div>
+
+          <div class="form-group">
+            <label for="confirm-password">Confirm Password</label>
+            <input type="password" id="confirm-password" name="confirm-password" placeholder="Confirm your password" required>
+          </div>
+
+          <div class="form-row">
+            <label class="remember-me">
+              <input type="checkbox" id="agree-terms" name="agree-terms">
+              <span>I agree to the terms and privacy policy</span>
+            </label>
+          </div>
+
+          <button type="submit" class="primary-btn">Create client account</button>
+
+          <p class="signup-text">
+            Already have an account?
+            <a href="index.html" class="text-link">Sign in here</a>
+          </p>
+
+          <div id="message-box" class="message" aria-live="polite"></div>
+        </form>
+      </section>
+    </div>
+  </div>
+
+  <script src="register.js"></script>
+</body>
+</html>

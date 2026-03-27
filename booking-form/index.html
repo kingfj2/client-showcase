@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Booking Form</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <div class="hero__content">
+        <p class="hero__eyebrow">Smart reservations made simple</p>
+        <h1>Book your next stay in minutes</h1>
+        <p class="hero__text">
+          A clean and modern booking experience designed to be fast, friendly,
+          and easy to navigate for every visitor.
+        </p>
+
+        <ul class="hero__features">
+          <li>Simple and guided form flow</li>
+          <li>Responsive modern interface</li>
+          <li>Instant booking summary</li>
+        </ul>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-visual__card hero-visual__card--calendar">
+            <div class="hero-visual__top">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="hero-visual__month">August Schedule</div>
+            <div class="hero-visual__grid">
+              <span>1</span>
+              <span>2</span>
+              <span class="is-active">3</span>
+              <span>4</span>
+              <span>5</span>
+              <span class="is-active">6</span>
+              <span>7</span>
+              <span>8</span>
+              <span>9</span>
+              <span>10</span>
+              <span class="is-active">11</span>
+              <span>12</span>
+            </div>
+          </div>
+
+          <div class="hero-visual__card hero-visual__card--workspace">
+            <div class="workspace">
+              <div class="workspace__screen">
+                <div class="workspace__header"></div>
+                <div class="workspace__row workspace__row--wide"></div>
+                <div class="workspace__row"></div>
+                <div class="workspace__row"></div>
+                <div class="workspace__button"></div>
+              </div>
+              <div class="workspace__base"></div>
+            </div>
+            <p>Designed for smooth travel and hospitality booking experiences.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="booking-card">
+        <div class="booking-card__header">
+          <h2>Reservation Details</h2>
+          <p>Fill in your trip information below.</p>
+        </div>
+
+        <form class="booking-form" id="bookingForm">
+          <div class="form-grid">
+            <label class="field">
+              <span>Full Name</span>
+              <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required />
+            </label>
+
+            <label class="field">
+              <span>Email Address</span>
+              <input type="email" id="email" name="email" placeholder="name@example.com" required />
+            </label>
+
+            <label class="field">
+              <span>Destination</span>
+              <select id="destination" name="destination" required>
+                <option value="">Choose a destination</option>
+                <option value="Boracay">Boracay</option>
+                <option value="Palawan">Palawan</option>
+                <option value="Siargao">Siargao</option>
+                <option value="Baguio">Baguio</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Guests</span>
+              <select id="guests" name="guests" required>
+                <option value="">Select guests</option>
+                <option value="1 Guest">1 Guest</option>
+                <option value="2 Guests">2 Guests</option>
+                <option value="3 Guests">3 Guests</option>
+                <option value="4 Guests">4 Guests</option>
+                <option value="5+ Guests">5+ Guests</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Check-in</span>
+              <input type="date" id="checkIn" name="checkIn" required />
+            </label>
+
+            <label class="field">
+              <span>Check-out</span>
+              <input type="date" id="checkOut" name="checkOut" required />
+            </label>
+          </div>
+
+          <label class="field field--full">
+            <span>Special Requests</span>
+            <textarea
+              id="requests"
+              name="requests"
+              rows="4"
+              placeholder="Add any preferences or notes for your stay"
+            ></textarea>
+          </label>
+
+          <div class="booking-actions">
+            <button type="submit" class="button button--primary">Confirm Booking</button>
+            <button type="reset" class="button button--secondary">Clear Form</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="summary" id="summary">
+      <div class="summary__card">
+        <p class="summary__label">Live Preview</p>
+        <h2>Your booking summary</h2>
+        <div class="summary__content" id="summaryContent">
+          <p>Complete the form to see your reservation summary here.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
